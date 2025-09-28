@@ -1,0 +1,144 @@
+.map-wrapper {
+  position: relative;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  height: 500px;
+}
+
+.map-container {
+  width: 100%;
+  height: 100%;
+}
+
+.map-error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  background: #f8f9fa;
+  color: #6c757d;
+  text-align: center;
+  padding: 20px;
+}
+
+.map-error h3 {
+  color: #495057;
+  margin-bottom: 10px;
+}
+
+.route-info {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: rgba(255,255,255,0.95);
+  padding: 15px;
+  border-radius: 8px;
+  backdrop-filter: blur(10px);
+  min-width: 200px;
+  z-index: 1000;
+}
+
+.route-info h4 {
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.route-stat {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+.stat-label {
+  font-weight: 500;
+}
+
+.stat-value {
+  font-weight: 600;
+  color: #3498db;
+}
+
+.stat-value.compliant {
+  color: #27ae60;
+}
+
+.stat-value.non-compliant {
+  color: #e74c3c;
+}
+
+.map-legend {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  background: rgba(255,255,255,0.95);
+  padding: 15px;
+  border-radius: 8px;
+  backdrop-filter: blur(10px);
+  z-index: 1000;
+}
+
+.map-legend h4 {
+  margin-bottom: 10px;
+  color: #2c3e50;
+  font-size: 14px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+  font-size: 12px;
+}
+
+.legend-color {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin-right: 8px;
+}
+
+.legend-color.fuel { background-color: #f39c12; }
+.legend-color.rest { background-color: #e74c3c; }
+.legend-color.pickup { background-color: #27ae60; }
+.legend-color.delivery { background-color: #8e44ad; }
+.legend-color.sleeper { background-color: #2980b9; }
+
+.map-loading {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(255, 255, 255, 0.9);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+}
+
+.map-loading p {
+  margin-top: 10px;
+  color: #7f8c8d;
+}
+
+/* Stop Popup Styles */
+.stop-popup {
+  font-family: inherit;
+}
+
+.stop-popup h4 {
+  color: #2c3e50;
+  margin-bottom: 10px;
+  border-bottom: 1px solid #ecf0f1;
+  padding-bottom: 5px;
+}
+
+.popup-content p {
+  margin-bottom: 5px;
+  font-size: 14px;
+}

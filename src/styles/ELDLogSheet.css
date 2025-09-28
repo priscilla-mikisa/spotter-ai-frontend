@@ -1,0 +1,189 @@
+.eld-logs-section {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  margin-top: 30px;
+}
+
+.eld-logs-section h2 {
+  color: #2c3e50;
+  margin-bottom: 25px;
+  font-size: 22px;
+  border-bottom: 2px solid #e74c3c;
+  padding-bottom: 10px;
+}
+
+.no-logs-message {
+  text-align: center;
+  padding: 40px;
+  color: #7f8c8d;
+}
+
+.compliance-status {
+  background: #d4edda;
+  border: 1px solid #c3e6cb;
+  color: #155724;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+.compliance-status.warning {
+  background: #fff3cd;
+  border-color: #ffeaa7;
+  color: #856404;
+}
+
+.log-sheet {
+  border: 2px solid #2c3e50;
+  background: white;
+  margin-bottom: 30px;
+}
+
+.log-header {
+  background: #ecf0f1;
+  padding: 15px;
+  border-bottom: 2px solid #2c3e50;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.log-field {
+  text-align: center;
+  padding: 5px;
+}
+
+.time-headers {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  border-bottom: 2px solid #2c3e50;
+}
+
+.empty-cell {
+  background: #ecf0f1;
+}
+
+.time-labels {
+  display: grid;
+  grid-template-columns: repeat(24, 1fr);
+  background: #ecf0f1;
+}
+
+.time-label {
+  text-align: center;
+  font-size: 10px;
+  font-weight: 600;
+  padding: 5px 2px;
+  border-right: 1px solid #bdc3c7;
+}
+
+.log-grid {
+  display: flex;
+  flex-direction: column;
+}
+
+.duty-row {
+  display: flex;
+  border-bottom: 1px solid #bdc3c7;
+  height: 40px;
+}
+
+.duty-label {
+  width: 120px;
+  background: #ecf0f1;
+  display: flex;
+  align-items: center;
+  padding: 0 15px;
+  font-size: 12px;
+  font-weight: 600;
+  border-right: 1px solid #bdc3c7;
+}
+
+.time-grid {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(24, 1fr);
+}
+
+.time-cell {
+  border-right: 1px solid #e3e8ef;
+  position: relative;
+  height: 100%;
+}
+
+.time-cell.active-driving { background-color: #f39c12; }
+.time-cell.active-on-duty { background-color: #e74c3c; }
+.time-cell.active-sleeper { background-color: #3498db; }
+.time-cell.active-off-duty { background-color: #95a5a6; }
+
+.totals-section {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin: 15px;
+}
+
+.total-hours {
+  text-align: center;
+  background: #f8f9fa;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+.total-hours .label {
+  font-size: 12px;
+  color: #6c757d;
+  margin-bottom: 5px;
+}
+
+.total-hours .value {
+  font-size: 18px;
+  font-weight: 700;
+  color: #2c3e50;
+}
+
+.remarks-section {
+  background: #f8f9fa;
+  padding: 15px;
+  border-top: 1px solid #bdc3c7;
+}
+
+.remarks-section h4 {
+  margin-bottom: 10px;
+  color: #2c3e50;
+}
+
+.remarks-content {
+  font-size: 12px;
+  line-height: 1.6;
+  color: #34495e;
+}
+
+.remark-entry {
+  margin-bottom: 3px;
+}
+
+/* Responsive Design for ELD Logs */
+@media (max-width: 768px) {
+  .log-header {
+    grid-template-columns: 1fr;
+    gap: 5px;
+  }
+  
+  .time-labels {
+    grid-template-columns: repeat(12, 1fr);
+  }
+  
+  .time-grid {
+    grid-template-columns: repeat(12, 1fr);
+  }
+  
+  .totals-section {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
